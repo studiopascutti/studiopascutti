@@ -27,11 +27,15 @@ La fotografia di Udine è stata rimossa. L’apertura presenta direttamente cons
 - File e ancore locali presenti, ID univoci, una H1 per pagina, sintassi JavaScript e `git diff --check` verificati.
 - Fonte del logo byte-identica; dati dei tracciati confrontati con l’originale.
 
+## Accesso clienti del 18 dicembre 2026
+
+Il pulsante «Area clienti» e i collegamenti «Accedi a Mastro» aprono [Mastro](https://clienti.mastro.tax/hub) in una nuova scheda. «Consulta i servizi online» apre la pagina dello studio con le istruzioni di accesso e i recapiti per l’assistenza.
+
 ## Prima del lancio definitivo
 
-Confermare l’indirizzo e-mail ordinario; fornire il collegamento OneClick e l’eventuale sistema di prenotazione; completare guide, circolari, modulistica e informative. I servizi non ancora collegati sono indicati come in preparazione, con contatto telefonico disponibile.
+Confermare l’indirizzo e-mail ordinario; definire l’eventuale sistema di prenotazione; completare guide, circolari, modulistica e informative. I servizi non ancora collegati sono indicati come in preparazione, con contatto telefonico disponibile.
 
-Il noindex resta presente, come richiesto dal README originario. Questa proposta è conservata sul ramo locale `design/proposta-grafica-2026`. La scrittura nel repository GitHub era stata rifiutata dai permessi dell’integrazione; nessuna modifica è stata applicata al ramo main o al sito GitHub Pages esistente.
+Il noindex resta presente, come richiesto dal README originario. La proposta resta nel ramo GitHub `design/proposta-grafica-2026`. Il ramo `main` e il sito pubblico restano invariati.
 
 ## Anteprime
 
